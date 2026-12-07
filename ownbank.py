@@ -3,8 +3,8 @@ import streamlit as st
 import joblib
 
 # Load model and encoder
-rf = joblib.load(r"C:\ML\bank_model.joblib")
-o = joblib.load(r"C:\ML\bank_encoder.joblib")
+rf = joblib.load("bank_model.joblib")
+o = joblib.load("bank_encoder.joblib")
 
 st.title("Bank Deposit Prediction App")
 
